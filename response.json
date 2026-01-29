@@ -1,0 +1,178 @@
+{
+    "status": "success",
+    "metadata": {
+        "processed_pairs": 3,
+        "time_taken": "1.17s"
+    },
+    "data": {
+        "vehicles": [
+            {
+                "vehicle_id": "V01",
+                "vehicle_type": "premium",
+                "capacity": 3,
+                "avg_speed_kmph": 30,
+                "total_cost": 116.64,
+                "total_time_minutes": 68.36,
+                "total_steps": 5,
+                "route_sequence": [
+                    {
+                        "step": 0,
+                        "location": "V01",
+                        "arrival_time": "08:00",
+                        "departure_time": "08:00"
+                    },
+                    {
+                        "step": 1,
+                        "location": "E01",
+                        "arrival_time": "08:03",
+                        "departure_time": "08:30"
+                    },
+                    {
+                        "step": 2,
+                        "location": "E02",
+                        "arrival_time": "08:33",
+                        "departure_time": "08:45"
+                    },
+                    {
+                        "step": 3,
+                        "location": "E03",
+                        "arrival_time": "08:54",
+                        "departure_time": "09:00"
+                    },
+                    {
+                        "step": 4,
+                        "location": "office",
+                        "arrival_time": "09:08"
+                    }
+                ],
+                "route_geometry": [
+                    {
+                        "segment_id": "V01_E01",
+                        "geometry": "ek}mAicwxMa@Sd@{@{@_@}CsA]OIEt@uATc@j@gAjDoGn@qAHOkAu@u@{@mDoE_FwGACGGIMNMHLl@t@TZxCdElDrE"
+                    },
+                    {
+                        "segment_id": "E01_E02",
+                        "geometry": "cl}mA_`xxMDFr@t@`An@XLpE|AlCx@rF~Aj@NlEnAlA^`AXzAf@|Ad@zAf@dAZD@THNDRFHBb@LxF|A`@JJDl@b@OTg@]ICsGkBc@OICICQGQEICkGmB{Ac@"
+                    },
+                    {
+                        "segment_id": "E02_E03",
+                        "geometry": "sh|mAsnwxMsC{@ICwBo@eAYs@UHWj@NlEnAlA^`AXzAf@|Ad@zAf@dAZD@THNDRFITIVIZcBtFsA~Ey@zCmBdHGTUdAEb@Ch@FTIDuBnAiCvAq@XGBcAb@EBa@PmBv@KDwHpDgAf@IBIDOFGBc@R_DpA{Ap@_@PEBcBt@{@^SH]PSJy@\\g@TaCfAiAf@ULIBYJc@PoAh@y@^yAp@{B`Aa@RSHq@X}Aj@KBu@Tu@RoAV{Dv@C@SB@N@P?d@?j@DfBBv@A\\ATCVCVg@xFAFOhEGlAAZf@CvAEXAZAP?^@n@Fr@Jn@Jr@HATq@MOCGAkAxEWfAYVWZe@j@MXA^?n@AX{@CE\\"
+                    },
+                    {
+                        "segment_id": "E03_office",
+                        "geometry": "ob_nA{fsxMSxAe@EICqA]iAYUx@U~@U|@WbAYfAOh@IZ_@n@y@xAz@h@fBhAFDJHGHU`@g@dAe@x@Q\\{AbBe@l@GDMLOJg@b@MJKHMHEBk@Zc@Rg@N}@\\s@XGBy@j@IDODu@Js@Rs@ZmAj@EBGD{@|@ONo@t@o@p@MPUf@o@rBKb@ADI\\@@DDDL@JCHEHIDSPGLGJiAvEkAzEaAnDGTa@h@kB|BiAzAKTKb@ETA@Of@WhAU|@Mj@_@|AIl@E\\?DCNANCZAD??Eb@ADC~@CVARCz@EdAGjAKjAQz@Ql@CFCL?HAPMAGGMOsC_DSOEEIG_BiAmAw@yBkA}Au@EAQKaAc@g@UIE[OKCa@Qe@UMEw@]KEs@Ye@SGCUIAA_C_AOG_@MQIIEsDcBeAa@eA]YKc@Me@OEAMEYIUCW]OQgAaAKK][mBeBa@UIAWAa@?e@Us@k@_Au@UMQEA?OEe@Em@Di@D[ASEGECCG]@S@a@Bo@?[?WEYIWEYKa@M[EKs@kAWSAC{I}KUYIKe@m@EEwFuG]c@OUGGSSGGJMBI@GL[BMTw@DOTu@HWLa@DBK`@ELYbA??"
+                    }
+                ]
+            },
+            {
+                "vehicle_id": "V02",
+                "vehicle_type": "normal",
+                "capacity": 4,
+                "avg_speed_kmph": 35,
+                "total_cost": 232.8,
+                "total_time_minutes": 133.59,
+                "total_steps": 5,
+                "route_sequence": [
+                    {
+                        "step": 0,
+                        "location": "V02",
+                        "arrival_time": "08:00",
+                        "departure_time": "08:00"
+                    },
+                    {
+                        "step": 1,
+                        "location": "E05",
+                        "arrival_time": "08:01",
+                        "departure_time": "09:15"
+                    },
+                    {
+                        "step": 2,
+                        "location": "E07",
+                        "arrival_time": "09:23",
+                        "departure_time": "09:30"
+                    },
+                    {
+                        "step": 3,
+                        "location": "E08",
+                        "arrival_time": "09:36",
+                        "departure_time": "10:00"
+                    },
+                    {
+                        "step": 4,
+                        "location": "office",
+                        "arrival_time": "10:14"
+                    }
+                ],
+                "route_geometry": [
+                    {
+                        "segment_id": "V02_E05",
+                        "geometry": "cmzmAqduxMj@D?M@i@@WCK?IH?F?tCDjFH~BHj@JV@D?Z@b@?D?~A@bA?|H@B?F??JA?E?C?eE?"
+                    },
+                    {
+                        "segment_id": "E05_E07",
+                        "geometry": "wmymAweuxM{BA}C?A?E?c@??M?M@u@?W@{G@sAH}E?QDkB?KBeADeB?I@E?G?G@CRqEDkA?kAE}A?kFCmBCc@OuAG]G]m@iDCOIa@Mi@Kc@e@oBMOQKMEOCQ@WJMHKDSLaAj@w@d@mAv@mA|@OFy@TaAf@wDlBOH]NIYKYQe@Wk@KWqBaEiBmDKUMUWg@m@oE[{B}AcL}@uGKm@QYQKFWF]?M@wAGu@_@sDASUiBC_@CUy@kJAECMASKaAASCSSaCO_BUuCG}@E}@?YD_@He@Nm@b@aAb@y@Ve@R_@^o@XcAPq@Ts@@Ek@CW@e@GeAE{@ABWDaBl@@"
+                    },
+                    {
+                        "segment_id": "E07_E08",
+                        "geometry": "el{mAcb{xMm@AE`BCVz@@dADd@FVAj@BTw@Lc@DOJDELc@zASx@k@rBU`@?@KRU`@Y`@CFGLKTCDM\\Sh@Mj@Ib@E^?TH|@Fz@P~B@HH|@XhD?@@B@XBN?@D~@BPUBW@WBiAFqAFaBHkBHmADG@w@DM?m@Dc@@G@G?S@q@BeADo@BaBDQ@A?O@M?I@_BFsA^aCz@a@\\qAvAa@`@}@`AmBnBmBjBEBEDi@f@oApAYV}@|@KFoBnBwBxBkAhAoAjAkAbAOLOLIMIIOQW]Wa@[k@Ug@k@{ASm@Oe@[}AIi@A_@?[B_C?q@qBI}@Cw@AQG}@@Bb@BHFJBlA"
+                    },
+                    {
+                        "segment_id": "E08_office",
+                        "geometry": "}i~mAobyxMCmAGKCICc@O?[@aBFCg@Aq@Eu@?i@s@T_AX}@Vk@Pk@Pk@TKDu@ViA`@g@Pe@Pa@NE@k@RsAd@E@e@PuBt@A?c@Po@T_@PiCpAKFSNA@YPMFKF]NKDi@Xc@Pc@Xo@VkAl@u@^qAp@KJUPe@j@GHIHMNIJKLKPEBEHEDQRIJKPSZW^KTQb@CHKf@CTOnAOnAMbA?@Kr@Gh@GZMx@ELKTYv@k@vAa@bAEJe@nAAPENO^iAnCc@bAKLI?MCc@Em@GQCYCQCYGq@I]GYGUEm@Mi@KUGEAKAk@KyASE@uBQm@Ii@GC?e@I_@Eo@Ig@Am@?{@@UB[FeDvB_@ToBn@m@RoIlCgDdAi@PoE~AgExAu@V[Jq@PG?U@EVk@~BWfA}@zDGXSz@ETCHQz@I\\Kl@GZAHId@AJADG\\Kl@O`AG^ADAF]|BIj@Kl@O~@?BCTEd@Db@?@BLBT?BO@KBETg@jEOt@Qv@Qt@a@rAELa@pAG\\Uj@GRIBSj@Md@Md@e@nBAHd@@P@V@H@FXa@Na@LiAb@cBp@q@X{@XEB_@Ns@X{@\\C@UHQFuBn@E@SFKBEBQDA@aA\\URKJOZKTMXINKTQ\\EJAHABCl@EnAE~A?\\EjA?JBJBFFJ@BDDHJD@D@TBRBv@Jt@HpAPp@Jx@JZD|@JXDH@J@CPUnAABCNq@jDg@jCYzAI^?HM^?@H`@@T@l@?NAt@?LAL?HA\\ANAHEZERQj@s@tBGRK`@ELYbA??"
+                    }
+                ]
+            },
+            {
+                "vehicle_id": "V03",
+                "vehicle_type": "normal",
+                "capacity": 6,
+                "avg_speed_kmph": 32,
+                "total_cost": 294.6,
+                "total_time_minutes": 42.38,
+                "total_steps": 4,
+                "route_sequence": [
+                    {
+                        "step": 0,
+                        "location": "V03",
+                        "arrival_time": "08:00",
+                        "departure_time": "08:00"
+                    },
+                    {
+                        "step": 1,
+                        "location": "E06",
+                        "arrival_time": "08:07",
+                        "departure_time": "08:15"
+                    },
+                    {
+                        "step": 2,
+                        "location": "E04",
+                        "arrival_time": "08:26",
+                        "departure_time": "08:30"
+                    },
+                    {
+                        "step": 3,
+                        "location": "office",
+                        "arrival_time": "08:42"
+                    }
+                ],
+                "route_geometry": [
+                    {
+                        "segment_id": "V03_E06",
+                        "geometry": "a_`nAeayxM??EbA@^PPVHX?n@Qn@Yp@i@LMFO\\CfAV`DLxAk@nCcBJFDBF?jBaA|EwBHWvBiAzAq@pCmA`@P\\Dh@ClIuBPGPB^RDFBAJEVOCbE?TDlB?p@@v@Ar@?l@CxA@`@B^DZR~@DPDPJ\\JVJTJXVl@Xp@Zl@Vb@d@h@@BFHHLOLSNw@j@mA|@YRi@VoBp@iA^kAb@IDSHo@d@_Ax@aB`Ba@`@[ZeFpFKLKLIH_@b@e@j@e@j@m@n@sBbCk@t@c@j@wArBW`@aBlCc@l@m@x@ONIDM@QA]GWEeAe@ECyAo@WOaBq@oCqAEAeAg@m@WAAEAQKECKEsAm@"
+                    },
+                    {
+                        "segment_id": "E06_E04",
+                        "geometry": "uf`nAkgwxMQIDKTHzAr@FBPHBBp@XjAj@|BbAPH|@`@x@^~Ar@dAb@TFZDLAD?RMXYZg@JOPWBEJMnCgEl@}@DIHIZ_@HMnDkEzAaBDC^c@FIJMZc@tE_Fz@y@@AzA_BzAqAVOPM~Am@~Ag@zAi@b@U`@YjA{@j@a@BCROIIOQW]Wa@[k@Ug@k@{ASm@Oe@[}AIi@A_@?[B_C?q@Eq@Ay@?k@Ae@?u@?q@@}A?G?[?uA?c@?}@?y@AWE]EUUiASs@Yu@Q[QYo@}@q@s@SOm@a@aAk@uBgA}HeE}H_E_EwB{DsBAAGCOI{Au@eB{@_@OMC[GSAo@@c@Fc@HYLKHUPYXu@bAqAvA[Z]Vg@RYHg@De@Ag@EkAa@yB_Au@_@cCmAy@a@{@c@YOWKo@[gCiAo@K{@EkACaBEeDAeAAS?W?k@@gCHk@AOAAHCVGt@OrE[hHGtAAHiHg@"
+                    },
+                    {
+                        "segment_id": "E04_office",
+                        "geometry": "}fbnAytzxMy@GDaBe@CIBs@EQAG?IIAPMtB]fEGr@Q~AKr@?BGTALKx@K`AGx@O~AAN@bAFn@FVZdBTz@JZJ`@F^?VGd@}AjHkAlFg@bDQr@A@gD`Hg@dAi@`@wD~AuFvBIBUHQFGBSLILGRuCxIWlAMx@GhB@f@dA`DRf@@BFLFPBDTXvAhAt@XNH\\LLZF\\J|B?H?@JrC@F@R@`@EVk@~BWfA}@zDGXSz@ETCHQz@I\\Kl@GZAHId@AJADG\\Kl@O`AG^ADAF]|BIj@Kl@O~@?BCTEd@Db@?@BLBT?BO@KBETg@jEOt@Qv@Qt@a@rAELa@pAG\\Uj@GRIBSj@Md@Md@e@nBAHd@@P@V@H@FXa@Na@LiAb@cBp@q@X{@XEB_@Ns@X{@\\C@UHQFuBn@E@SFKBEBQDA@aA\\URKJOZKTMXINKTQ\\EJAHABCl@EnAE~A?\\EjA?JBJBFFJ@BDDHJD@D@TBRBv@Jt@HpAPp@Jx@JZD|@JXDH@J@CPUnAABCNq@jDg@jCYzAI^?HM^?@H`@@T@l@?NAt@?LAL?HA\\ANAHEZERQj@s@tBGRK`@ELYbA??"
+                    }
+                ]
+            }
+        ],
+        "summary": {
+            "total_cost_all_vehicles": 644.04
+        }
+    }
+}
